@@ -1,0 +1,347 @@
+﻿{
+  "version": 1,
+  "items": [
+    {
+      "combo": "!Tab",
+      "display": "Alt+Tab",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：切换任务",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!+Tab",
+      "display": "Alt+Shift+Tab",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：反向切换任务",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!Esc",
+      "display": "Alt+Esc",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：按打开顺序切换窗口",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!F4",
+      "display": "Alt+F4",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：关闭当前窗口",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!Space",
+      "display": "Alt+Space",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：窗口系统菜单",
+      "blockByDefault": false,
+      "exe": [
+        "PowerToys.exe",
+        "PowerToys.PowerLauncher.exe"
+      ],
+      "keywords": "PowerToys Run"
+    },
+    {
+      "combo": "#Tab",
+      "display": "Win+Tab",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：任务视图",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#d",
+      "display": "Win+D",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：显示桌面",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#e",
+      "display": "Win+E",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：打开资源管理器",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#r",
+      "display": "Win+R",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：运行",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#l",
+      "display": "Win+L",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：锁定电脑（通常无法拦截）",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#i",
+      "display": "Win+I",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：打开设置",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#x",
+      "display": "Win+X",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：快速链接菜单",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#v",
+      "display": "Win+V",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：剪贴板历史",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#.",
+      "display": "Win+.",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：表情与符号面板",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#Space",
+      "display": "Win+Space",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：切换输入法/键盘布局",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#+s",
+      "display": "Win+Shift+S",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：截图（截图工具）",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#a",
+      "display": "Win+A",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：快速设置",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#n",
+      "display": "Win+N",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：通知中心",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#s",
+      "display": "Win+S",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：搜索",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#k",
+      "display": "Win+K",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：投射",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#p",
+      "display": "Win+P",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：投影",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#h",
+      "display": "Win+H",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：语音输入",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#u",
+      "display": "Win+U",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：辅助功能",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#w",
+      "display": "Win+W",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：小组件",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#z",
+      "display": "Win+Z",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：贴靠布局",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#^d",
+      "display": "Win+Ctrl+D",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：新建虚拟桌面",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#^F4",
+      "display": "Win+Ctrl+F4",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：关闭虚拟桌面",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#^Left",
+      "display": "Win+Ctrl+Left",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：上一个虚拟桌面",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#^Right",
+      "display": "Win+Ctrl+Right",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：下一个虚拟桌面",
+      "blockByDefault": false
+    },
+    {
+      "combo": "^!Delete",
+      "display": "Ctrl+Alt+Delete",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：安全桌面（无法拦截）",
+      "blockByDefault": false
+    },
+    {
+      "combo": "^+Esc",
+      "display": "Ctrl+Shift+Esc",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：任务管理器",
+      "blockByDefault": false
+    },
+    {
+      "combo": "#PrintScreen",
+      "display": "Win+PrintScreen",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：全屏截图到图片文件夹",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!Enter",
+      "display": "Alt+Enter",
+      "source": "catalog-system",
+      "hint": "Windows 系统快捷键：属性 / 全屏（视程序而定）",
+      "blockByDefault": false
+    },
+    {
+      "combo": "!Space",
+      "display": "Alt+Space",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：PowerToys Run / 部分启动器（也可能是窗口系统菜单）",
+      "blockByDefault": false,
+      "exe": [
+        "PowerToys.exe",
+        "PowerToys.PowerLauncher.exe"
+      ],
+      "keywords": "PowerToys Run"
+    },
+    {
+      "combo": "^Space",
+      "display": "Ctrl+Space",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：Everything 或其他启动器；也常见于输入法",
+      "blockByDefault": false,
+      "exe": [
+        "Everything.exe"
+      ],
+      "keywords": "Everything"
+    },
+    {
+      "combo": "^!w",
+      "display": "Ctrl+Alt+W",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：微信（常见默认，可能被改过）",
+      "blockByDefault": false,
+      "exe": [
+        "WeChat.exe",
+        "Weixin.exe"
+      ],
+      "keywords": "微信 WeChat"
+    },
+    {
+      "combo": "^!z",
+      "display": "Ctrl+Alt+Z",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：QQ（常见默认，可能被改过）",
+      "blockByDefault": false,
+      "exe": [
+        "QQ.exe",
+        "QQNT.exe"
+      ],
+      "keywords": "QQ"
+    },
+    {
+      "combo": "^!q",
+      "display": "Ctrl+Alt+Q",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：部分通讯或截图软件",
+      "blockByDefault": false
+    },
+    {
+      "combo": "^!a",
+      "display": "Ctrl+Alt+A",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：部分截图 / QQ 相关",
+      "blockByDefault": false,
+      "exe": [
+        "QQ.exe",
+        "QQNT.exe"
+      ],
+      "keywords": "QQ 截图"
+    },
+    {
+      "combo": "F1",
+      "display": "F1",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：Snipaste 贴图等（常见自定义）",
+      "blockByDefault": false,
+      "exe": [
+        "Snipaste.exe"
+      ],
+      "keywords": "Snipaste"
+    },
+    {
+      "combo": "F3",
+      "display": "F3",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：Snipaste 截图等（常见自定义）",
+      "blockByDefault": false,
+      "exe": [
+        "Snipaste.exe"
+      ],
+      "keywords": "Snipaste"
+    },
+    {
+      "combo": "^!f",
+      "display": "Ctrl+Alt+F",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：Everything 或其他搜索工具",
+      "blockByDefault": false,
+      "exe": [
+        "Everything.exe"
+      ],
+      "keywords": "Everything"
+    },
+    {
+      "combo": "#^n",
+      "display": "Win+Ctrl+N",
+      "source": "catalog-software",
+      "hint": "常见软件快捷键（仅供对照，不代表本机一定注册了）：部分工具的新窗口快捷键",
+      "blockByDefault": false
+    }
+  ]
+}
